@@ -130,7 +130,7 @@ function defaultState() {
         posts:[ { id:'d1', authorId:'owner', text:'手很忙這樣😳', media:'', images:[], time: iso(60), views:'', likes:'', comments:'', shares:'', saves:'', ownerLiked:false } ] },
     },
     music: {
-      qq: { name:'江语晨', avatar:'assets/avatar-jiang.jpg', searchHint:'', cash:'', favCount:'', localCount:'', audioText:'精彩待收听', boughtCount:'', playlistCount:'0', favPlaylistCount:'0', songs:[ { id:'s1', title:'我的宝贝', artist:'江语晨', cover:'', audio:'', fav:true, played:true, liked:true, vip:true, artistVerified:true, plays:'', likes:'', listening:'', credits:'', comments:'', duration:'' } ] },
+      qq: { name:'江语晨', avatar:'assets/avatar-jiang.jpg', searchHint:'', cash:'', favCount:'', localCount:'', audioText:'精彩待收听', boughtCount:'', playlistCount:'0', favPlaylistCount:'0', songs:[ { id:'s1', title:'你是我的一场雨', artist:'江语晨', cover:'assets/music/rain-cover.jpg', audio:'assets/music/rain.mp3', fav:true, played:true, liked:true, vip:true, artistVerified:true, plays:'', likes:'', listening:'', credits:'', comments:'', duration:'' } ] },
       apple: { name:'江语晨', avatar:'assets/avatar-jiang.jpg', featuredTitle:'你是我的一场雨', featuredArtist:'江语晨 · 最新发行', featuredCover:'',
         discover:{ section1:'热播金曲：国语流行', cardLabel:'专属精选', cardTitle:'', cardSub:'', cardCover:'', section2:'2026 热门歌曲', cards:[] },
         radio:{ section1:'推荐电台', cardLabel:'专属精选', cardTitle:'', cardSub:'', cardCover:'', section2:'新近内容', items:[] },

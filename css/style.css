@@ -3095,3 +3095,6 @@ body.play #layout #phone{width:393px;height:852px;max-width:none;max-height:none
 #editor input,#editor select,#editor textarea{padding:10px 12px;border-radius:10px;font-size:15px}
 /* 状态栏时间间距恢复（2026-12-25 v1.31） */
 .statusbar{padding:0 34px 6px;letter-spacing:0;font-variant-numeric:normal}
+/* 状态栏时钟间距（2026-12-25 v1.32：不用等宽数字，紧凑） */
+.statusbar .time,.statusbar{letter-spacing:-.02em}
+.statusbar{font-variant-numeric:normal;padding-left:38px}

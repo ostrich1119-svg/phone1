@@ -197,16 +197,7 @@ function migrate(next, saved) {
   next.photos = normalizePhotos(next.photos); // v31 照片带上传时间：旧字符串数组转 {id,edName,src,time}，不丢图
   // v33 锁屏文字：旧默认浅蓝在浅色壁纸上看不清，迁成白色；自己选过的其他颜色保留
   if (!next.phone.lockTextColor || String(next.phone.lockTextColor).toLowerCase() === '#159cd8') next.phone.lockTextColor = '#ffffff';
-  if (!next.phone.addedKakaoWeverse) {
-    next.phone.apps = [...(next.phone.apps || [])];
-    for (const id of ['kakaotalk', 'weverse']) if (!next.phone.apps.includes(id)) next.phone.apps.push(id);
-    next.phone.addedKakaoWeverse = true;
-  }
-  if (!next.phone.addedX) {
-    next.phone.apps = [...(next.phone.apps || [])];
-    if (!next.phone.apps.includes('x')) next.phone.apps.push('x');
-    next.phone.addedX = true;
-  }
+  next.phone.addedKakaoWeverse = true; next.phone.addedX = true; // 2026-12-25 默认不装 KakaoTalk/Weverse/X，不再自动补
   delete next.people; delete next.owner;
   next.version = 2;
   return next;
