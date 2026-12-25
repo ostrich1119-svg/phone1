@@ -96,6 +96,7 @@ async function storageEstimate() {
 // v20 迁移：旧版共通人物库复制到每个 app 各一份（之后各自独立、互不影响，不丢人）；
 // 旧版共通机主资料复制到各 app 机主资料（之后单独设置）。只在旧存档上跑一次。
 function migrate(next, saved) {
+  try{ if(next.wechat&&Array.isArray(next.wechat.stickers)) next.wechat.stickers=next.wechat.stickers.filter(x=>!String(x).startsWith('assets/stickers/')); }catch(e){}
   if (!saved || typeof saved !== 'object') return next;
   const clone = v => JSON.parse(JSON.stringify(v));
   const socialApps = ['instagram', 'threads', 'weibo', 'xhs', 'douyin'];
@@ -288,7 +289,7 @@ function personById(id, app = 'wechat') {
 }
 
 // 当前壁纸：没设过（旧存档空字符串）用默认富士山
-const wallpaperURL = () => state.phone.wallpaper || 'assets/wallpapers/fuji.jpg';
+const wallpaperURL = () => state.phone.wallpaper || 'assets/wallpapers/seaside.jpg';
 // 主题颜色：把强调色写进 CSS 变量，编辑器和手机一起变
 function applyTheme() {
   const t = THEMES.find(x => x.id === state.phone.theme) || THEMES[0];

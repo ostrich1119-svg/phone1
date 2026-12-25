@@ -3093,3 +3093,5 @@ body.play #layout #phone{width:393px;height:852px;max-width:none;max-height:none
 .f .f-hint{font-weight:400;color:#999;font-size:12.5px}
 .hint{font-size:13px;color:#999;line-height:1.6}
 #editor input,#editor select,#editor textarea{padding:10px 12px;border-radius:10px;font-size:15px}
+/* 状态栏时间间距恢复（2026-12-25 v1.31） */
+.statusbar{padding:0 34px 6px;letter-spacing:0;font-variant-numeric:normal}

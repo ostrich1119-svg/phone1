@@ -35,7 +35,6 @@ const appDisplayName = a => (typeof state !== 'undefined' && state.phone?.appNam
 
 // 默认壁纸（编辑器「📱 手机 → 外观」点选即换，也可上传自己的）
 const WALLPAPERS = [
-  { id:'fuji', name:'富士山', src:'assets/wallpapers/fuji.jpg' },
   { id:'seaside', name:'海边晨光', src:'assets/wallpapers/seaside.jpg' },
   { id:'pink-purple', name:'粉紫渐变', src:'assets/wallpapers/pink-purple.jpg' },
   { id:'night', name:'深蓝夜空', src:'assets/wallpapers/night.jpg' },
@@ -75,9 +74,9 @@ function defaultState() {
     // 「设置」机主卡单独一份；微信/IG/Threads/小红书/微博/Bubble/QQ 等各 app 机主资料各自独立，互不覆盖
     settings: { name:'JessieChiang', avatar:'assets/avatar-jiang.jpg', color:'#f2a7bb' },
     phone: {
-      wallpaper:'assets/wallpapers/fuji.jpg', theme:'green', password:'', carrier:'中国联通', wifiName:'',
+      wallpaper:'assets/wallpapers/seaside.jpg', theme:'green', password:'', carrier:'中国联通', wifiName:'',
       lockTextColor:'#ffffff', // 锁屏天气组件直接读 weather（与天气 App 同一份）
-      apps: ['wechat','alipay','meituan','bubble','qqmusic','xhs','weibo','instagram','threads','notes','douyin','youtube','camera','meitu','applemusic','map','weather','phone','sms','photos','settings','kakaotalk','weverse','x'], // 与空间一致的桌面顺序
+      apps: ['wechat','meituan','bubble','qqmusic','xhs','weibo','instagram','threads','safari','douyin','youtube','camera','meitu','applemusic','map','weather','phone','sms','photos','settings'], // 与空间一致的桌面顺序
       appNames:{}, appBadges:{}, dock:null, customApps:[], // 应用管理：改名/红徽/Dock/自建应用（🧩 应用栏）
       lockNotifs: [
         { id:'n1', app:'Bubble', title:'江语晨 Jessie', text:'睡醒摟不管時差了先騷擾你', time: iso(3) },
