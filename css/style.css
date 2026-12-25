@@ -1,3 +1,7 @@
+@font-face{font-family:"SF Pro Display";src:url("../assets/fonts/SFProDisplay-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"SF Pro Display";src:url("../assets/fonts/SFProDisplay-Medium.woff2") format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"SF Pro Display";src:url("../assets/fonts/SFProDisplay-Semibold.woff2") format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"SF Pro Display";src:url("../assets/fonts/SFProDisplay-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
 /* 打包苹果字体 SF Pro Display 全字重（英文/数字，来源 jsDelivr CDN beex333/SFWeb，文件在 assets/fonts/，Windows 双击 file:// 本地加载）；中文 PingFang 无官方免费下载，用 Noto Sans SC 替代（接近苹方），Mac/iPhone 上优先系统 PingFang */
 /* ===== 基础 ===== */
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}

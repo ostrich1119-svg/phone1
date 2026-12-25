@@ -104,7 +104,7 @@ function defaultState() {
         { id:'mo1', authorId:'owner', text:'今天的晚霞好浪漫🤍', images:[], time: iso(4), location:'', likes:[{personId:'p1'},{personId:'p2'}], comments:[{personId:'p1', name:'', avatar:'', text:'好好看', replyTo:'', image:''}] },
         { id:'mo2', authorId:'p1', text:'週末去看海啦', images:[], time: iso(26), location:'', likes:[{personId:'p2'}], ownerLiked:false, comments:[{personId:'p2', name:'', avatar:'', text:'我們是哪一種', replyTo:'', image:''},{personId:'p1', name:'', avatar:'', text:'來了也不叫的那一種', replyTo:'朋友B', image:''}] },
       ],
-      stickers: [1,2,3,4,5,6,7,8].map(i => 'assets/stickers/' + i + '.gif'), // GIF 表情：编辑器里从相册/文件导入，存 dataURL
+      stickers: [], // 表情包默认空（2026-12-25 Daniel：需要时自己在编辑器上传）
     },
     bubble: {
       name:'江语晨 Jessie', avatar:'assets/avatar-jiang.jpg', bio:'喜歡唱歌 喜歡吃吃喝喝🥰', background:'assets/bubble-bg.jpg', days:131,
