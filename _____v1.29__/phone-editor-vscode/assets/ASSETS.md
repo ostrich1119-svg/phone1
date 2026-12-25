@@ -1,0 +1,213 @@
+# 模板与图标清单
+
+Daniel 发给 Muse 的截图/图标已导入：`assets/icons/` 为裁切后实际使用的图标，`assets/templates/` 为界面模板对照图（压缩版，含私人内容的只作对照、不预填进默认数据），`assets/stickers/` 为 GIF 表情。
+
+- `000-meituan-profile.jpg` ← 原文件 `00FECD65-CB93-46E9-8EE1-5D6909B6A608-photo-3D982E88-AF3E-45F1-B82F-54E3DF100CA4.jpg`
+- `001-icon-weather.jpg` ← 原文件 `02063A4E-FB1D-49CC-B046-4B7B2E876899-photo-1186DC52-8810-45E5-A6FE-E734A6D0420C.jpg`
+- `002-weibo-comments-dark.jpg` ← 原文件 `03A0021D-AB19-48F2-89AD-3F2611EEA0D0-photo-23904ED5-8B8D-4A97-BE87-7F0E359A71A3.jpg`
+- `003-xhs-profile-font-check.jpg` ← 原文件 `05E107DD-B979-4252-92A8-E8002BB4CE72-photo-792CF62E-A963-4E22-9565-2564FD78DC1E.jpg`
+- `004-icon-qqmusic.jpg` ← 原文件 `064EC586-A444-410F-B371-B421ABEB8399-photo-478E0248-35E3-4C23-B2D6-7250D72BF712.jpg`
+- `005-screenshot-005.jpg` ← 原文件 `06810DBF-04D3-42E3-AF8A-2B25CC50F356-IMG_5868.gif`
+- `006-home-screen.jpg` ← 原文件 `0690C533-A327-480F-B760-833FB0E639D5-photo-4A309EDD-B959-4AC6-9951-87A2BCC9E405.jpg`
+- `007-meituan-food-list.jpg` ← 原文件 `0C1F6858-E55A-4122-8B5E-5BE8D1903BAC-photo-B2F2AB2B-836E-4EC3-9A2D-61260EC90789.jpg`
+- `008-lock-screen-fuji.jpg` ← 原文件 `0CD16D8F-EA66-4B4B-B5C2-0BFD18F48B83-photo-9CD4C1BC-0334-4B05-BC5A-5F8826F6FF05.jpg`
+- `009-icon-douyin.jpg` ← 原文件 `0D257435-433C-45E8-904A-CF3732AD43C4-photo-FEE9D276-4D17-4D0C-BB3B-C0C1BA2F251F.jpg`
+- `010-meituan-home.jpg` ← 原文件 `113E18FA-B88F-410F-9B2D-B8A9B19D0119-photo-735DE572-620B-4B00-9DEE-B8D7D25F012C.jpg`
+- `011-icon-xhs-label.jpg` ← 原文件 `1D9D3EE8-CE70-49E1-BCE1-2420DF4003B3-photo-99CA2A26-F70F-4CD7-8371-7BCFF1F8719C.jpg`
+- `012-screenshot-012.jpg` ← 原文件 `1F6FD6CC-BA72-4333-909C-389BCCA24D62-IMG_5867.gif`
+- `013-weibo-home.jpg` ← 原文件 `1FC85C34-D48C-424B-B4D4-00FB3ECF431A-photo-44B51937-3B0B-42C9-A466-4FEF1011E7C9.jpg`
+- `014-home-icons-crop.jpg` ← 原文件 `217D1D1B-DA18-46C5-BE24-26874EAFAE02-photo-729979F8-911B-4FC9-AE84-0862A4239F06.jpg`
+- `015-bubble-chat.jpg` ← 原文件 `21A2E989-A81D-488F-9A65-D8D1F85E189D-photo-2897E68D-F337-44D6-9ED3-07828845B49E.jpg`
+- `016-settings.jpg` ← 原文件 `24B29549-3D42-40E5-AD80-F8F3B8F7D182-photo-84613976-3AA1-4AB7-BBB4-5D6115C1DABB.jpg`
+- `017-icon-alipay.jpg` ← 原文件 `26079709-2313-494F-B6FF-8AFF3687C5EF-photo-EB038642-FFDE-45C6-BFE8-51DF19F356EE.jpg`
+- `018-wechat-detail.jpg` ← 原文件 `29CB6D73-9821-4FA3-9C21-C580B84FDC33-photo-89FA2267-32E4-426E-9806-345B09D80B17.jpg`
+- `019-instagram-home.jpg` ← 原文件 `2CE3FC80-8BC8-4BAD-A320-CC3A9ED08B33-photo-2431D315-7544-4A66-891B-B9442B3AEB90.jpg`
+- `020-home-screen-2.jpg` ← 原文件 `2E836793-CB5C-4A13-927C-3159EF5E420A-photo-D2F5DF32-2072-4B94-AEFA-42912A7EE4AE.jpg`
+- `021-icon-applemusic.jpg` ← 原文件 `2E94A723-B69C-4C42-9912-CF2840A7F36C-photo-38D605B2-CA0B-4245-9DFA-E46223C56C02.jpg`
+- `022-weibo-profile.jpg` ← 原文件 `3047FEB3-DA2A-48FD-B8B0-A69C424DE3E5-photo-31C3CB9D-44B5-4B11-97B6-4921ACFC6B7A.jpg`
+- `023-qqmusic-my-icons.jpg` ← 原文件 `30D85041-1EFF-472D-94DF-C7D8C1527FA2-photo-C06F38EA-4A5F-4B86-95E8-E6822FE154D5.jpg`
+- `024-bubble-chat-2.jpg` ← 原文件 `314498B4-93EB-4812-B5DB-F39D4E5D1C41-photo-12EF5C62-0660-4BE4-BC18-5C87A8787B2F.jpg`
+- `025-icon-instagram.jpg` ← 原文件 `374A4322-72D1-4518-9B77-66320AC21981-photo-5CAE5CA2-A952-49C1-B1F6-81945097014F.jpg`
+- `026-screenshot-026.jpg` ← 原文件 `37AD4672-82DB-4D53-9524-8AA045046390-photo-A3E3CD97-12E3-4330-B3DA-68F2C27474B0.jpg`
+- `027-screenshot-027.jpg` ← 原文件 `38CF1A1E-338E-4BC8-8846-1A20047AEBE9-photo-3DBE6B7C-0AFA-4F46-9D54-D2A3BF83CF07.jpg`
+- `028-applemusic-library-list.jpg` ← 原文件 `3A77053B-D574-4BC4-9DE3-736F1C3AE3F8-photo-F286FF34-478E-41A2-B1AC-18EC2EAED7EF.jpg`
+- `029-wechat-me.jpg` ← 原文件 `3C1B553A-075F-4852-A773-EFD2792ACDE5-photo-DDE5DEE9-B454-4DCF-960D-DD226C6179DE.jpg`
+- `030-applemusic-artists.jpg` ← 原文件 `3D6C7A1F-551B-4B76-B5B8-9CFB8394003C-photo-1343F7DF-1CF9-432B-84B6-F4B4EAF9FAB0.jpg`
+- `031-icon-photos.jpg` ← 原文件 `3DABDC5F-1F21-441D-883C-03CF06FBC2F1-photo-C90FAF5F-0232-4555-A9C6-B096251FC119.jpg`
+- `032-camera-viewfinder.jpg` ← 原文件 `482BC052-688A-4C3B-8418-F3EF47B9FA44-photo-8BB46570-0650-48F8-808B-50635521EBCA.jpg`
+- `033-xhs-home.jpg` ← 原文件 `50CBA51C-354C-463B-9195-CEFBC45F2BA4-photo-BEC6F6AA-EA28-4735-85EA-DF6FFE5E13CC.jpg`
+- `034-bubble-chat-3.jpg` ← 原文件 `58FE4D3C-AA45-4A8E-BE57-026C046A5229-photo-739CD593-BAC8-43A7-9DE0-C285DDB0FC7E.jpg`
+- `035-bubble-profile.jpg` ← 原文件 `5C06904D-8907-4384-9A67-365ACE9D31E0-photo-1CF443B5-4D10-48BE-BEBF-45E2A3249562.jpg`
+- `036-wechat-chat.jpg` ← 原文件 `61E712AD-C84C-4982-876E-697BDC2BD423-photo-F8822E71-39A5-4904-B95C-23757D07F534.jpg`
+- `037-icon-xhs.jpg` ← 原文件 `623C1164-B7CF-439F-89E8-37293FC5F276-photo-ACC59077-CB0E-4C79-9719-90296C7661A3.jpg`
+- `038-applemusic-playlist.jpg` ← 原文件 `636F4F44-9A6C-4A69-88FD-66AD3F92049B-photo-09771915-F781-4133-88B1-110AD5920E80.jpg`
+- `039-threads-home.jpg` ← 原文件 `6431056C-3088-46FF-A5ED-A326E6618C88-photo-20524788-7499-4AE0-8666-E5404DECA377.jpg`
+- `040-instagram-messages.jpg` ← 原文件 `6606B868-5DFE-43D7-91CE-F151A7BEE066-photo-3B57E2E0-3679-42B1-BB67-6E78EBFF7E99.jpg`
+- `041-weibo-home-2.jpg` ← 原文件 `67F6C8AF-020E-4A3D-918B-7C169D4091EE-photo-5739EF38-44E3-490B-BA21-D35288AFB85C.jpg`
+- `042-jiang-avatar-photo.jpg` ← 原文件 `6A0B232B-11E3-4080-8CFF-C03C2B39BAFD-photo-6ED9F714-E45C-4BC2-BCA4-91C038FA7B76.jpg`
+- `043-weibo-feed.jpg` ← 原文件 `6D8992B8-4972-44C7-8368-CAB8EDDE0B87-photo-B1F151F6-40C9-4672-AFA6-61490D88E088.jpg`
+- `044-icon-meitu.jpg` ← 原文件 `6E0384A7-B506-4EA4-A4AA-232E0A2C4AC3-photo-941F0A3F-4A19-4050-9C65-C3173E4EEE2C.jpg`
+- `045-xhs-home-2.jpg` ← 原文件 `707C3C8B-FF5E-4199-A340-D32694B31E98-photo-0D147C7A-857B-4F5C-A159-F43553A1D63C.jpg`
+- `046-icon-bilibili.jpg` ← 原文件 `728010A9-03EA-4C34-ABA5-0AB773A1123C-photo-D6551B44-F578-4EAF-9F72-DD452B63E99C.jpg`
+- `047-map-template.jpg` ← 原文件 `72A308AF-39A1-4F61-8CEA-09474E045AEB-photo-DCC2142E-5A4D-4A70-9550-637254CEFD95.jpg`
+- `048-meituan-home-2.jpg` ← 原文件 `72E873F9-236C-4234-9CAC-DD83960BD4DF-photo-8E4F0F66-4ADB-4D54-8C19-C28C22C96E80.jpg`
+- `049-status-icons.jpg` ← 原文件 `7834512F-EDA2-4298-9E6F-0662F2CA090D-photo-BBD83187-66A6-4531-BCA2-9F16A74B9D90.jpg`
+- `050-weather-template.jpg` ← 原文件 `78C9D4E8-897C-4C3F-92F6-F46275EC24B7-photo-9C2BEFE3-B186-4DA3-9673-2BF00DBBA63C.jpg`
+- `051-wechat-discover.jpg` ← 原文件 `79C68D28-E8EF-41A4-B530-415BDF1A3E3B-photo-1ABBD8E2-EC90-42C5-BF9F-8918DBDF17A2.jpg`
+- `052-icon-notes.jpg` ← 原文件 `7B7065C6-C3F4-4B1F-BCFC-BE28F18ACD0A-photo-15958533-B857-45BA-ABAE-4EAC68BED353.jpg`
+- `053-icon-wechat.jpg` ← 原文件 `7C9AE177-2323-44BA-A7DC-ACCD57D1CD2E-photo-14118B0C-3F2F-4554-8B43-676D07E19552.jpg`
+- `054-bubble-settings.jpg` ← 原文件 `7E1250D5-5989-4545-8F39-5C05535B9F3E-photo-B413E9A2-A444-463D-BB9E-7B4AAA157696.jpg`
+- `055-applemusic-library.jpg` ← 原文件 `810620E2-A10A-4BFF-8150-103A828EB314-photo-93043433-4A9E-4E3D-8E41-3A65A8AE25C7.jpg`
+- `056-applemusic-radio.jpg` ← 原文件 `875997E9-3A61-4A60-AB62-AEE834FF85EE-photo-880F293B-3D0C-4ADC-AE9E-016EDBB932CF.jpg`
+- `057-icon-camera.jpg` ← 原文件 `8897518A-D57D-4BCC-A9F3-A40252268E8F-photo-3649E708-3584-491E-BA23-FBA15247AD8B.jpg`
+- `058-screenshot-058.jpg` ← 原文件 `8A7C9282-4B85-437B-A4D4-E9DF6A9A0D20-IMG_5866.gif`
+- `059-icon-threads.jpg` ← 原文件 `8B20527D-6A7C-457B-B89C-DAFF2311BD10-photo-82F30BF4-FD9B-4FB3-AFBA-F8B0E638487C.jpg`
+- `060-icon-moments.jpg` ← 原文件 `8BEC2BE2-3E94-4976-9D73-FD1146C1A21D-photo-17922EF7-C207-4DD3-94CB-DAAD52C40248.jpg`
+- `061-wechat-contacts.jpg` ← 原文件 `90782712-FC82-4A22-A38A-F3D0B329D690-photo-9017C398-F462-4063-8875-8202B4798C16.jpg`
+- `062-instagram-post.jpg` ← 原文件 `92570905-69AC-4F8B-911D-1975B47F22C3-photo-70058A48-90EA-4492-99A8-FE5913F7B891.jpg`
+- `063-xhs-me.jpg` ← 原文件 `9688ACD4-9B15-4166-AF99-A4ACB22A3C72-photo-C89C60E9-1EDB-4895-B01B-07CFBD6E4CD8.jpg`
+- `064-jiang-gif.jpg` ← 原文件 `9E23F25F-C64E-45DB-9782-17341322745A-IMG_5871.gif`
+- `065-threads-profile.jpg` ← 原文件 `9E48FDE7-ABD1-4B33-9C25-698C2334E5E2-photo-203448E7-FE4A-434A-997F-B59AFAF48460.jpg`
+- `066-icon-weibo.jpg` ← 原文件 `9E69D9E6-1A2A-4F5B-B02E-960FF916DFB4-photo-0F26A801-C385-4027-BACF-BB2F1ACCA666.jpg`
+- `067-meituan-list.jpg` ← 原文件 `9F7AE4BA-AFEE-4CFC-87E7-5BFECD1BF843-photo-1DF96CB9-71DB-4896-B623-515693BB3866.jpg`
+- `068-threads-activity.jpg` ← 原文件 `A12A1B8C-91D6-48BA-9098-094AB176DC83-photo-0624BA57-E7F3-4C15-B32B-FBC139F64E68.jpg`
+- `069-chat-home.jpg` ← 原文件 `A4DF2DB5-4975-4CAD-8D93-BACE606FE6DD-photo-3902BE05-9009-40AF-9A73-F33338DF45F1.jpg`
+- `070-applemusic-discover.jpg` ← 原文件 `A6DCB0B0-72E0-48AF-B15C-D73EAD06F58E-photo-F89A1EBA-51FF-4D96-A69F-DF0BB56C0D27.jpg`
+- `071-xhs-profile-jiang.jpg` ← 原文件 `A91CEA4A-3B3A-4494-8875-7EA93990E931-photo-77EA8004-273E-421D-8A97-1123AF30B0FF.jpg`
+- `072-weibo-profile-jiang.jpg` ← 原文件 `A9CA8F1A-6891-4286-B65D-6FEAD8505EBF-photo-41AB808B-F003-4368-ADA0-7EE4B5B319E3.jpg`
+- `073-moments-likes-avatars.jpg` ← 原文件 `AAB69B42-8380-409F-A2BE-8D2440EB4B04-photo-57C9CEF2-ECC5-4FCD-9DA6-19861709FA9E.jpg`
+- `074-jiang-gif-2.jpg` ← 原文件 `B02781C6-095B-4855-AF0D-DFDADB0CF45C-IMG_5870.gif`
+- `075-icon-sms.jpg` ← 原文件 `B29F387F-17DF-4CA4-8E37-03D4E8D1FF4A-photo-57BA8CFF-2B18-4C7B-94C5-14E2F7E559A4.jpg`
+- `076-wechat-discover-2.jpg` ← 原文件 `B3417073-EFD3-4AC7-BABC-5436CF5BDF51-photo-9B6B0844-C3B0-45E7-9C75-A5650FB46CB9.jpg`
+- `077-xhs-me-2.jpg` ← 原文件 `B398004F-D6F8-45C8-B964-87B1772CC8E6-photo-D93A94F4-C5F2-4083-9EF3-DF66CCE9876B.jpg`
+- `078-meitu-camera.jpg` ← 原文件 `B411EDCB-C8A0-46AB-B578-9898B0A4305A-photo-A82C0FB4-F846-4DD6-8238-D4575C0C6ADE.jpg`
+- `079-wechat-contacts-2.jpg` ← 原文件 `BD066060-E644-434C-A726-1CCA021CCF8F-photo-6C3DA8E0-5B2E-4EE0-B203-C72FACF95160.jpg`
+- `080-applemusic-songs.jpg` ← 原文件 `C160A949-F454-468C-A57B-1FEDD93422AE-photo-293C3F24-4B81-44DE-86C2-DEBE1082389C.jpg`
+- `081-weibo-home-3.jpg` ← 原文件 `C3959F9E-CB47-455E-B70A-4888A619E78A-photo-D41E7DCA-A215-470B-9C56-9F6D230AF7D1.jpg`
+- `082-jiang-gif-3.jpg` ← 原文件 `C67D1F8F-5E4A-438B-B2D3-A6A2B72A38A2-IMG_5869.gif`
+- `083-wechat-contacts-3.jpg` ← 原文件 `CB1A9D76-AE28-47DD-8E7F-2FB56849B3BD-photo-34A46A9F-E491-4B1F-BB4F-D97B59E7D5AA.jpg`
+- `084-jiang-photo.jpg` ← 原文件 `CDC987C2-3599-461A-86FE-3142B8A3C129-photo-D3E93E4E-DDCB-4DC4-948F-8950B821FDBD.jpg`
+- `085-qqmusic-me.jpg` ← 原文件 `CE0CEF90-2D84-431B-B2B2-5E57BE26F53A-photo-02F7ECFE-2015-4503-A2C2-1F5764D156D0.jpg`
+- `086-jiang-gif-4.jpg` ← 原文件 `CEA919EE-F91B-4C18-B181-AC895F041A66-IMG_5872.gif`
+- `087-threads-home-2.jpg` ← 原文件 `CFD888F9-C70A-4FD1-AE77-3E61E93711BE-photo-FE6070C5-3F80-4622-82D1-7D881516B9F4.jpg`
+- `088-applemusic-home.jpg` ← 原文件 `D04E5F70-C328-4C1D-BACE-319DF24C2B76-photo-B3A66A67-1AE5-46F3-AD98-E5A975888B1A.jpg`
+- `089-icon-douyin-2.jpg` ← 原文件 `D103A550-78A7-4526-9764-B0DA671752E6-photo-7AEF7170-272A-4F31-8183-D621C5FA5D04.jpg`
+- `090-jiang-gif-5.jpg` ← 原文件 `D2F51EA5-3390-4E15-9B23-5AF8C13E4238-IMG_6175.gif`
+- `091-moments-comments.jpg` ← 原文件 `D8ADFF66-23E5-415C-A084-B058DC284919-photo-6BEA28A1-1252-4441-8FFC-76B24EF88D38.jpg`
+- `092-icon-yellow-rabbit-unused.jpg` ← 原文件 `DABD8386-59AB-4508-BEA1-940E3E9223A6-photo-2B4E4A71-81D8-49C9-A948-9CDD26586B84.jpg`
+- `093-icon-bubble.jpg` ← 原文件 `DCDFC7CB-908D-49CD-83C4-78BA5177D1A6-photo-D2D71B20-0838-40E8-8FCB-B84D3AC30A7E.jpg`
+- `094-meituan-categories.jpg` ← 原文件 `DDBAEB13-0BE3-40C0-9A72-0042B25C8F7E-photo-04BC01F9-4529-4217-AC97-65C4C57BF0B4.jpg`
+- `095-icon-phone.jpg` ← 原文件 `E7D1A324-EB5B-4DDB-AD14-528284728F74-photo-37851612-4DF9-43B9-8CA3-D463B0A247AE.jpg`
+- `096-instagram-post-2.jpg` ← 原文件 `F05B9C17-0584-4E48-BC66-80D72E9CCA08-photo-3DEBD289-0FD3-440B-8327-CCBE87BE7BA1.jpg`
+- `097-applemusic-library-2.jpg` ← 原文件 `F098DC3C-98C5-4699-A8FD-36B107BF757B-photo-F6715ED4-D4E7-45A1-9BF2-5E2B5FC44148.jpg`
+- `098-meituan-profile-2.jpg` ← 原文件 `F0F28A61-1116-42DE-8F12-088FB212D1A2-photo-C4BB283E-8D55-45B4-88A7-DED36321BAA6.jpg`
+- `099-meituan-list-2.jpg` ← 原文件 `F0F8A484-97C9-44CE-9EE3-B735787173FC-photo-8FA6C929-50A0-465F-A2C0-EB9CBC63EDE8.jpg`
+- `100-wechat-discover-3.jpg` ← 原文件 `F10702BF-684D-4334-ABBB-9D50069825E3-photo-0E706568-614C-4662-A48F-CC525D878E67.jpg`
+- `101-weibo-video.jpg` ← 原文件 `F36EF556-DC37-463A-9E99-920079DE8AC2-photo-FAD2CB36-0B4E-4F0D-AA03-720BD4A409CC.jpg`
+- `102-weibo-comments.jpg` ← 原文件 `F520205A-7211-42D7-8ECF-A75397625D03-photo-BFB51399-B71C-4743-8FB8-7F8231B231AF.jpg`
+- `103-instagram-profile.jpg` ← 原文件 `F5ACB8FF-4556-4DF3-B9B6-C28EE990C1B8-photo-259AA083-334A-4811-A63A-F38FE8BDFE62.jpg`
+- `104-threads-discover.jpg` ← 原文件 `F751F56E-183D-4C37-967F-13D32DAB621E-photo-F80CD106-91E2-48DD-AC01-1E8E82850D05.jpg`
+- `105-wechat-detail-2.jpg` ← 原文件 `FB7C1323-8777-4152-B1AD-26C1DC4FBAE2-photo-173E1C99-DD8F-40E2-841D-EBA0F16EFF6B.jpg`
+- `106-icon-map.jpg` ← 原文件 `FEF64325-2708-4BFD-8B1F-83213D59659B-photo-544B7878-90AA-4F52-BF6A-7F4EE8900095.jpg`
+- `107-wechat-chat-2.jpg` ← 原文件 `FF0792B3-7EA0-4C72-8D62-BC4AFC2477F9-photo-A1ED49A3-113B-49F5-BB1F-04C0C9ED9E11.jpg`
+- `recordings/0CE687C9-7D13-46DF-A5D4-0F327D3F988E-ScreenRecording_12-22-2026 下午3-00-13_1.mp4` ← 录屏模板
+- `recordings/18AFA466-A99F-434D-90FE-F6E3BD1AF419-ScreenRecording_12-22-2026 下午3-56-58_1.mp4` ← 录屏模板
+- `recordings/736DEE45-94B6-4977-BD58-53B8E41F295B-ScreenRecording_12-22-2026 下午1-01-07_1.mp4` ← 录屏模板
+- `recordings/B83A4E4A-6AA5-41EC-B38B-7B35C7D3C583-ScreenRecording_12-22-2026 下午3-43-40_1.mp4` ← 录屏模板
+- `108-wechat-chat-list-20261223.jpg` ← Daniel 2026-12-23 微信聊天列表模板（私人内容只作对照，不预填）
+- `109-wechat-contacts-20261223.jpg` ← Daniel 2026-12-23 微信通讯录模板；裁出 wx-new-friend/wx-group/wx-tag/wx-official/wx-service-account/wx-enterprise 图标
+- `110-wechat-discover-20261223.jpg` ← Daniel 2026-12-23 微信发现模板
+- `111-wechat-me-20261223.jpg` ← Daniel 2026-12-23 微信「我」模板；裁出 wx-me-service/fav/moments/works/shop/emoji/settings 图标
+- `112-wechat-moments-20261223.jpg` ← Daniel 2026-12-23 微信朋友圈模板（封面大图/名字头像探出/动态行/双点胶囊；私人名字内容只作对照，不预填）
+- `113-weibo-me-20261223.jpg` ← Daniel 2026-12-23 微博「我」模板（私人账号数字不预填）
+- `114-weibo-discover-20261223.jpg` ← 微博发现热搜模板
+- `115-weibo-home-20261223.jpg` ← 微博首页关注流模板
+- `116-weibo-profile-20261223.jpg` ← 江语晨微博主页模板
+- `117-weibo-icon-20261223.jpg` ← 微博 icon 黄底红眼，已居中贴合为桌面图标 assets/icons/weibo.png
+
+- v8 微博线条图标 wb-*.png：八宫格/右上工具裁自 118 模板，底栏/转评赞裁自 119 模板，居中透明底。
+
+- v9: 天气/地图图标照 Daniel 图裁切居中；assets/map-bund.jpg 为 OpenStreetMap 瓦片拼图（上海外滩，© OpenStreetMap contributors）；天气默认值为 2026-12-23 上海天气（weather.com）；模板图 118-124。
+- `125-instagram-home-light-20261223.jpg` ← Daniel 2026-12-23 Instagram 浅色首页模板（私人账号只作对照，不预填）
+- `126-instagram-post-light-20261223.jpg` ← Daniel 2026-12-23 Instagram 帖子动作行/点赞模板（私人内容只作对照，不预填）
+- `127-instagram-me-light-20261223.jpg` ← Daniel 2026-12-23 Instagram「我」页模板（私人账号数字不预填）
+- `128-weibo-tabbar-20261223.jpg` ← Daniel 2026-12-23 微博底栏模板；裁出 wb-home/video/discover/msg/me 五图标（透明底居中）
+- `129-home-20261223.jpg` ← Daniel 2026-12-23 主页模板（app 清单/徽标数字不照搬）
+- `130-lock-fuji-20261223.jpg` ← Daniel 2026-12-23 锁屏富士山模板（私人通知不照搬）；默认壁纸用已有富士山裁去底部按钮的 `assets/wallpaper-fuji-clean.jpg`
+- `131-qqmusic-me-20261223.jpg` ← Daniel 2026-12-23 QQ音乐「我的」模板（私人数字不预填）
+- `132-qqmusic-icons-20261223.jpg` ← QQ音乐收藏/本地/有声/已购黑图标；裁出 qq-fav/local/audio/bought（透明底居中，仅收藏可点）
+- `133-threads-home-20261223.jpg` ← Daniel 2026-12-23 Threads 主页模板（私人账号内容不预填）
+- `134-threads-me-20261223.jpg` ← Daniel 2026-12-23 Threads「我」模板（私人账号数字不预填）
+- `templates/135-settings-20261223.jpg` — 设置界面模板（Daniel 2026-12-23 截图，私人名字/Wi-Fi 名不预填）；行图标裁自此图：`icons/set-flight/wifi/bluetooth/cellular/hotspot/battery/vpn.png`（VPN 底部被搜索框遮挡处补绘）
+- `templates/136-settings-icon-20261223.jpg` — 设置齿轮图标原图，裁居中为 `icons/settings.png`（桌面/Dock/编辑器共用）
+- `templates/137-xhs-home-20261223.jpg` — 小红书发现瀑布流模板（Daniel 2026-12-23 截图，私人账号/地名/数字不预填）
+- `templates/138-xhs-me-20261223.jpg` — 小红书「我」页模板（深色封面/三数/三卡/笔记页签；私人账号数字不预填）
+- `templates/139-xhs-note-detail-20261223.jpg` — 小红书笔记详情模板（关注胶囊/多图圆点/合集群聊胶囊/评论区/底部计数）
+- `templates/140-bubble-chat-20261223.jpg` — Bubble 聊天模板（Daniel 2026-12-23 截图，对话内容不预填；左右以 Daniel 更正为准：机主右绿、粉丝左白）
+- `templates/141-bubble-profile-20261223.jpg` — Bubble 机主主页模板（全屏背景/圆头像/ARTIST/简介/+天数/主页胶囊）
+- `icons/status-signal.png` / `status-wifi.png` / `status-battery.png` — 状态栏三图标，裁自 Daniel 2026-12-23 三图（去棋盘格透明底）；`icons/status.png` 为三者拼合版（信号 Wi-Fi 电池，基线对齐）
+- `map-bund.svg` — 自绘 Apple Maps 风格上海外滩矢量底图（浅米陆地/浅蓝黄浦江/白路灰边/橙主干道/绿公园/中文标注外滩·东方明珠·陆家嘴·南京东路·外白渡桥/蓝色定位点），v20 起替代旧 OSM 拼图 `map-bund.jpg`（已删除）
+- `templates/142-map-apple-20261223.jpg` — 地图 UI 模板（天气AQI卡/右中毛玻璃竖胶囊/底部毛玻璃大卡；截图私人地点地址不预填）
+- `wallpapers/` — v22 默认壁纸 6 张：fuji（富士山）/ seaside（海边晨光）/ pink-purple（粉紫渐变）/ night（深蓝夜空）/ mint（薄荷绿）/ sunset（晚霞橙），后五张为程序绘制渐变图
+- `icons/qq-*.png` — v22 QQ音乐图标全部裁自模板图 `templates/143-qqmusic-20261223.jpg`（搜索绿标/信封/三横线/装扮/日签/关注/收藏/本地/有声/已购/加号/导入/新建歌单/心/播放/列表/聊天星/我的），透明底居中
+- `icons/phone.png` — v34 通话图标：Daniel 原图（237792F8）完整缩放，绿底白话筒完整居中、不裁话筒、无白边
+- `icons/meituan.png` — v34 美团外卖图标：Daniel 原图（AC3A4EED）原样缩放，黄袋鼠+白底原色，不改颜色不重绘
+- `templates/144-wechat-me-20261223.jpg` — 微信「我」页模板（小号灰蓝二维码/状态与朋友胶囊/七行图标/底栏；私人名字微信号不预填）
+- `icons/wx-me-qr.png` + `icons/wx-me-service/fav/moments/works/shop/emoji/settings.png` — v23 重新裁自模板 144，透明底、内容居中于 144×144 画布
+- v23 电话/信息/相机/美图秀秀图标均为内联 SVG 线条图标（照 Daniel 2026-12-23 截图绘制），无新增图片素材；截图私人号码/联系人不预填、不存模板图
+- `meituan/*.jpg` — v25 美团默认商家图，裁自模板 145–148（鸡柳大人大图/彭浦一炸/淮南牛肉汤/唐小研/海底捞/粤茗客/沪阿大/老弄堂/杨国福/桥头排骨/陆湘/胡万/樟荣/沪上绍鼎/老香港），商家数据照截图；`icons/mt-night.png` 夜宵分类图标裁自模板 145 白转透明
+- `templates/145-meituan-home-20261223.jpg` — 美团首页模板（黄顶地址/搜索/六分类/大图推荐/附近商家/底栏；截图酒店地址不预填）
+- `templates/146-meituan-list1-20261223.jpg` / `147-meituan-list2-20261223.jpg` / `148-meituan-list3-20261223.jpg` — 美团商家列表模板（商家卡/评分/标签/神券）
+- `templates/149-threads-bluev-20261223.jpg` — Threads 主页蓝V模板（蓝色锯齿徽章白勾紧贴用户名后；IG 同款徽章）
+- `templates/150-threads-reply-20261223.jpg` — Threads 回复串模板（原帖竖线连回复/回复头像用户名时间三点/红心带数/操作行）
+
+- `templates/151-douyin-me-20261223.jpg` — 抖音「我」页模板（大背景/圆头像绿加号/四计数/五功能/作品网格；私人账号数字不预填）
+- `templates/152-douyin-feed-20261223.jpg` — 抖音推荐 feed 模板（黑底全屏/顶栏推荐/右栏计数/左下文案/底栏；上滑跳下一个）
+
+- `templates/153-applemusic-library-20261223.jpg` — Apple Music 资料库模板（红图标行；私人歌单不预填）
+- `templates/154-applemusic-home-20261223.jpg` — Apple Music 主页模板（专属精选大卡横滑/最近播放；江语晨最新发行卡作默认示例）
+- `templates/155-applemusic-songs-20261223.jpg` — Apple Music 歌曲列表模板（播放/随机播放红钮/封面歌名歌手/紧凑三点）
+- `templates/156-photos-library-20261223.jpg` — 照片图库模板（大标题+N个项目/菜单选择胶囊/五列无间隙网格/底部图库精选集胶囊+搜索圆；截图私人照片不预填）
+- `templates/157-settings-lower-20261223.jpg` — 设置下半部分模板（接在 VPN 下面：通用/辅助功能/操作按钮/待机显示/控制中心/墙纸/搜索/显示与亮度/相机/主屏幕与App资源库/Siri 白卡分组+底部搜索胶囊）
+- `icons/set-general/accessibility/action-button/standby/control-center/wallpaper/search/display/camera/home-screen/siri.png` — v31 设置下半部分行图标，裁自模板 157，居中
+- `icons/photos.png` — v31 修正居中：彩色花瓣正中央（bbox 中心 255.5,255.5）、去灰边白边偏移
+
+- `templates/158-qqmusic-favorites-20261223.jpg` — QQ音乐我的收藏列表模板（标签/全部播放/编号歌名歌手绿勾VIP耳机数/竖三点/播放条；私人歌单数字不预填）
+- `templates/159-qqmusic-recent-20261223.jpg` — QQ音乐最近播放列表模板（全部/歌曲/专辑/歌单/视频标签/同步条/红心数/当前绿字；私人数字不预填）
+
+- `templates/160-threads-me-posts-20261223.jpg` — Threads 我的页串文模板（虚线气泡/普通串文/引用卡；私人账号内容不预填）
+- `templates/161-threads-detail-20261223.jpg` — Threads 串文详情模板（顶栏串文浏览数/最相关全部/评论列表/添加到串文胶囊）
+- `templates/162-ig-likers-20261223.jpg` — IG 点赞行模板（头像叠放+粗体用户名+和其他用户赞了；截图账号内容不预填）
+- `templates/164-weibo-profile-20261223.jpg` — 微博主页模板（红V黄边/粉性别标/金SVIP/V指数橙胶囊/超话直播卡/标签字号/置顶/底部栏；截图数字内容不预填，编辑器可填）
+- `templates/165-weibo-me-20261223.jpg` — 微博我页模板（头像名字简介在线/SVIP红横幅会员中心/四计数对齐/八宫格/经常访问）
+
+- `templates/166-weibo-profile-expanded-20261223.jpg` — 微博主页展开版模板（字体颜色/字号：名字黑一行/计数黑灰/橙胶囊/认证IP简介邮箱灰/好友橙数字/标签灰选中黑橙下划线；截图邮箱数字不预填）
+- `templates/167-weibo-me-20261223.jpg` — 微博我页模板（字号整体缩小：名字20/简介14灰/计数19+14/八宫格14/经常访问/任务中心；截图私人账号数字不预填）
+- `templates/168-ig-me-20261223.jpg` — IG 我页模板（黑加号/计数/名字简介/编辑分享加人/发现用户推荐卡；非机主人物头像圆框适配；截图账号数字不预填）
+
+- `templates/169-qqmusic-player-20261223.jpg` — QQ音乐播放页模板（黑胶唱片封面/歌名歌手标签词曲/红心数/进度播放暂停上下首；截图数字不预填，红心数编辑器每首歌单独填）
+- `templates/170-applemusic-player-20261223.jpg` — Apple Music 播放页模板（灰渐变大封面/歌名歌手星标/进度已暂停/音量；截图歌曲不预填）
+- `templates/171-ig-likers-20261223.jpg` — IG 点赞行模板（头像叠放+粗体用户名+和其他用户赞了，点赞人不带蓝V；截图账号不预填）
+- `templates/172-incoming-call-20261223.jpg` — 来电界面模板（全屏照片/大名/信息语音信箱/滑动接听；截图人物不预填）
+- `templates/173-incall-20261223.jpg` — 通话中模板（计时/六圆钮/红挂断）
+- `templates/174-youtube-me-20261223.jpg` — YouTube「我」页模板（账号/头像名字/创建频道/订阅 Premium/历史记录横排/媒体库稍后观看与赞过的视频；私人账号与历史内容不预填）
+- `templates/175-youtube-home-20261223.jpg` — YouTube 首页模板（标志/分类/视频大封面/时长/频道信息/悬浮底栏；广告不做，截图广告与视频内容不预填）
+- `templates/176-douyin-cert-20261223.jpg` — 抖音认证模板（黄V+歌手，名字下认证行；截图账号/抖音号/数字不预填）
+- `templates/177-douyin-me-20261223.jpg` — 抖音我页模板（头像右下绿加号/计数/五功能/作品标签字号；截图私人账号不预填）
+- `templates/178-sms-detail-20261223.jpg` — 短信详情模板（iMessage 灰气泡/时间分隔/链接蓝/底部输入胶囊；截图私人号码内容不预填）
+- `templates/179-ig-comment-20261223.jpg` — IG 评论模板（文案下粗体用户名+评论内容+右小爱心；截图账号内容不预填）
+- `templates/180-douyin-feed-date-20261223.jpg` — 抖音推荐流日期模板（左下 @名字 · 12月9日/右栏头像爱心评论收藏分享；截图账号内容不预填）
+- `templates/181-douyin-person-profile-20261223.jpg` — 抖音添加的人物主页模板（大背景/圆头像名字认证抖音号/获赞关注粉丝/简介标签群聊/已关注发私信去听歌/作品音乐推荐/置顶作品网格；截图账号数字不预填，编辑器这个人下面填）
+- `templates/182-xhs-card-too-long-20261223.png` — 小红书卡片过长问题截图（占位封面撑成长条；v71 改短依据）
+- `templates/183-xhs-waterfall-20261223.jpg` — 小红书发现页瀑布流模板（双列封面比例约 1:1~4:5/标题两行/小头像名字+右爱心数；截图账号内容不预填）
+- `templates/184-map-current-20261223.png` — 修改前地图问题截图（旧小卡/简单底图）
+- `templates/185-map-apple-bund-expanded-20261223.jpg` — Apple 地图外滩展开面板模板（天气AQI/右中胶囊/地点大圆图标/最近搜索；截图私人地点不预填，编辑器可改）
+- `templates/186-map-apple-bund-collapsed-20261223.jpg` — Apple 地图外滩收起搜索胶囊模板（全屏底图/右下胶囊/底部搜索）
+- `map-bund.svg` — v77 照截图重绘上海外滩底图（黄浦江弯道/东方明珠/陆家嘴/外滩/豫园/路名地点标注）
+- `templates/187-qqmusic-player-duration-20261223.png` — QQ音乐播放页时长问题截图（进度条两边 0:00；v78 时长字段提前到歌名歌手下面、手动时长优先于 30 秒试听显示）
+
+- `templates/188-camera-mobile-20261223.jpg` — 相机真机适配问题截图（头尾固定高挤压取景、底部黑空；v81 相机+美图头尾随视口收缩、安全区）
+- `templates/189-threads-editor-mixed-20261223.png` — Threads 编辑器计数/点赞/评论混在一起问题截图（v84 IG/Threads 三区分开依据；截图账号内容不预填）
+
+- `templates/190-threads-comment-leak-20261223.png` — Threads 评论下漏出开发注释文字问题截图（捡手机工具 v1.1 修复依据；截图账号内容不预填）
+- `templates/191-sms-dialogue-20261223.png` — 信息详情只有一条短信、不能对话的问题截图（捡手机工具 v1.2 信息对话串编辑 + 剧本短信对话修复依据；截图号码内容不预填）

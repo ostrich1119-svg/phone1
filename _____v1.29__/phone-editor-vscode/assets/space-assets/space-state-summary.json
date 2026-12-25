@@ -1,0 +1,36 @@
+{
+  "source": "artifact getstate 2026-12-23 (read-only)",
+  "note": "空间上传的 blob 图片只有相对 URL，action 不提供文件下载，无法原样打包；已把可读的结构/顺序/主页资料对齐进 js/data.js，图标壁纸头像用她发过的模板图裁切。PIN/WiFi名等私人字段未写入。",
+  "owner": "JessieChiang",
+  "carrier": "中国移动",
+  "lockColor": "#159cd8",
+  "appOrder": [
+    "微信",
+    "支付宝",
+    "美团外卖",
+    "Bubble",
+    "QQ音乐",
+    "小红书",
+    "微博",
+    "Instagram",
+    "Threads",
+    "相册",
+    "备忘录",
+    "设置",
+    "抖音",
+    "YouTube",
+    "电话",
+    "相机",
+    "美图秀秀",
+    "Apple Music",
+    "信息",
+    "地图",
+    "天气"
+  ],
+  "dock": [
+    "电话",
+    "信息",
+    "相册",
+    "设置"
+  ]
+}
